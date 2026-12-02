@@ -2,9 +2,9 @@
 
 Just a small standard-library CLI for summarizing local Codex session JSONL logs.
 
-![alt text](image.png)
+![alt text](docs/image.png)
 
-![alt text](image-1.png)
+![alt text](docs/image-1.png)
 
 ```powershell
 python .\codexstats.py
